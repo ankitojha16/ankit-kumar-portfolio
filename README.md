@@ -9,7 +9,7 @@ A personal portfolio showcasing my work and interests in full-stack development 
 - Responsive portfolio with About, Skills, Projects, Education, GitHub activity, Resume, and Contact sections
 - Interactive cosmic canvas background and project and resume modals
 - Project details, including WealthTrack, WealthLens, WealthCompass, and SmartReminder
-- GitHub profile and repository activity
+- GitHub profile, recently updated public repositories, and contribution activity loaded from public APIs
 
 ## Built with
 
