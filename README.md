@@ -33,6 +33,8 @@ npm run build
 npm run preview
 ```
 
+The build checks TypeScript and writes the production site to `dist/`.
+
 ## Deployment
 
 Pushing to `main` triggers the GitHub Actions workflow in `.github/workflows/deploy.yml`, which builds the site and deploys `dist/` to GitHub Pages. You can also deploy manually by publishing the generated `dist/` directory.
