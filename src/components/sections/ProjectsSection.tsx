@@ -10,7 +10,8 @@ import {
   Compass, 
   CreditCard, 
   Bell, 
-  ChevronRight 
+  ChevronRight,
+  GraduationCap
 } from 'lucide-react';
 import { GithubIcon } from '../ui/Icons';
 import { FEATURED_PROJECTS } from '../../data/portfolioData';
@@ -29,7 +30,8 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
     { id: 'Personal Finance', label: 'Personal Finance' },
     { id: 'FinTech Insights', label: 'FinTech Insights' },
     { id: 'Academic Systems', label: 'Academic Systems' },
-    { id: 'Productivity', label: 'Productivity' }
+    { id: 'Productivity', label: 'Productivity' },
+    { id: 'Learning & Career', label: 'Learning & Career' }
   ];
 
   const filteredProjects = activeCategory === 'all'
@@ -43,6 +45,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
       case 'Compass': return <Compass className={`${size} text-cosmic-lavender`} />;
       case 'CreditCard': return <CreditCard className={`${size} text-amber-400`} />;
       case 'Bell': return <Bell className={`${size} text-rose-400`} />;
+      case 'GraduationCap': return <GraduationCap className={`${size} text-cosmic-lavender`} />;
       default: return <Layers className={`${size} text-cosmic-lavender`} />;
     }
   };

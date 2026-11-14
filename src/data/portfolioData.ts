@@ -26,6 +26,31 @@ export const PERSONAL_INFO = {
 
 export const FEATURED_PROJECTS: Project[] = [
   {
+    id: 'skillsphere',
+    title: 'SkillSphere',
+    category: 'Learning & Career',
+    badge: 'AI-Powered EdTech Platform',
+    tagline: 'A complete learning and career development platform for students',
+    description: 'A full-stack learning platform that helps students build technical skills and prepare for their careers. SkillSphere brings together structured courses, progress tracking, AI-assisted study tools, and practical career resources.',
+    problem: 'Students often have to piece together learning resources, progress tracking, interview practice, and career preparation across disconnected services.',
+    solution: 'Built a unified platform for learning and career development, combining a course library and student dashboard with AI-powered study assistance and career tools.',
+    features: [
+      'Course discovery, enrollment, structured lessons, and learning progress tracking',
+      'Personalized learning goals and AI-generated study roadmaps',
+      'AI study assistant, technical assessments, and mock interviews',
+      'Career analytics, internship opportunities, and resume tools',
+      'Student portfolios, project collaboration, community, and achievements'
+    ],
+    technologies: ['Python', 'Django', 'PostgreSQL', 'Bootstrap 5', 'Chart.js'],
+    myContribution: 'Designed and developed a full-stack student learning and career platform with Django, relational data models, interactive dashboards, and integrated AI-assisted learning features.',
+    githubUrl: 'https://github.com/ankitojha16/skillsphere',
+    liveUrl: 'https://skillsphere-cyan.vercel.app/',
+    status: 'Live & Production',
+    verifiedNote: 'Live Django application with PostgreSQL-backed learning and career features.',
+    iconName: 'GraduationCap',
+    previewImage: 'projects/skillsphere.svg'
+  },
+  {
     id: 'wealthtrack',
     title: 'WealthTrack',
     category: 'Personal Finance',

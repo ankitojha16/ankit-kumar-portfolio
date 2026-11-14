@@ -1,7 +1,7 @@
 export interface Project {
   id: string;
   title: string;
-  category: 'Personal Finance' | 'FinTech Insights' | 'Academic Systems' | 'Productivity';
+  category: 'Personal Finance' | 'FinTech Insights' | 'Academic Systems' | 'Productivity' | 'Learning & Career';
   badge: string;
   tagline: string;
   description: string;
