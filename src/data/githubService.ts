@@ -31,12 +31,12 @@ export interface GithubContributions {
 const FALLBACK_REPOS: GithubRepo[] = [
   {
     name: 'wealthtrack',
-    description: 'Offline-first personal finance tracker with Next.js, React, TypeScript, Tailwind CSS, IndexedDB and PWA.',
+    description: 'Offline-first personal finance & wealth analytics PWA with Next.js, TypeScript, IndexedDB, Supabase RLS, 20 calculators, FIRE & debt forecasters.',
     html_url: 'https://github.com/ankitojha16/wealthtrack',
     stargazers_count: 3,
     forks_count: 0,
     language: 'TypeScript',
-    updated_at: '2025-02-15T12:00:00Z'
+    updated_at: '2026-12-03T03:20:00Z'
   },
   {
     name: 'wealthlens',
