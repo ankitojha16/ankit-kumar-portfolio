@@ -74,6 +74,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
               <button
                 key={cat.id}
                 type="button"
+                aria-pressed={activeCategory === cat.id}
                 onClick={() => {
                   sound.playClick();
                   setActiveCategory(cat.id);
@@ -145,7 +146,7 @@ export const ProjectsSection: React.FC<ProjectsSectionProps> = ({ onSelectProjec
                 {/* Central Title Display */}
                 <div className="relative z-10 max-w-[75%]">
                   <span className="text-[10px] font-mono tracking-widest uppercase text-cosmic-lavender/80">
-                    Project 0{idx + 1}
+                    Project {String(idx + 1).padStart(2, '0')}
                   </span>
                   <h3 className="flex items-center gap-3 text-2xl sm:text-3xl font-bold text-white group-hover:text-cosmic-lavender transition-colors">
                     <span className="w-10 h-10 shrink-0 rounded-xl bg-white/10 border border-white/10 flex items-center justify-center">

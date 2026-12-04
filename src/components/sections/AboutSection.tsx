@@ -54,7 +54,7 @@ export const AboutSection: React.FC = () => {
                   <span className="text-white font-medium">Graphic Era Deemed to be University</span> in Dehradun, Uttarakhand, with graduation expected in <span className="text-white font-medium">May 2028</span>.
                 </p>
                 <p>
-                  My engineering journey is driven by hands-on execution. Rather than treating code as theory, I build tangible systems—ranging from low-level C/C++ transactional models to modern offline-first Progressive Web Apps like <span className="text-cosmic-lavender font-medium">WealthTrack</span>.
+                  My engineering journey is driven by hands-on execution. Rather than treating code as theory, I build tangible systems—ranging from low-level C/C++ transactional models to full-stack platforms like <span className="text-cosmic-lavender font-medium">WealthTrack</span> and <span className="text-cosmic-neon font-medium">SkillSphere</span>.
                 </p>
                 <p>
                   Having a background that combines <span className="text-white">Commerce with Mathematics</span> and Computer Applications, I have a deep curiosity for the intersection of <span className="text-cosmic-neon font-medium">Software Development and Financial Technology</span>. I study financial research, personal budgeting architectures, and market analytics, implementing them into accessible digital tools.

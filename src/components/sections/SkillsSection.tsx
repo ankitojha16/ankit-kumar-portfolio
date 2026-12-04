@@ -54,6 +54,7 @@ export const SkillsSection: React.FC = () => {
           <div className="flex flex-wrap items-center justify-center gap-2 max-w-3xl">
             <button
               type="button"
+              aria-pressed={selectedCategory === 'all'}
               onClick={() => {
                 sound.playClick();
                 setSelectedCategory('all');
@@ -70,6 +71,7 @@ export const SkillsSection: React.FC = () => {
               <button
                 key={cat.id}
                 type="button"
+                aria-pressed={selectedCategory === cat.id}
                 onClick={() => {
                   sound.playClick();
                   setSelectedCategory(cat.id);

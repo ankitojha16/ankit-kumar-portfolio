@@ -186,6 +186,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: 'TypeScript', category: 'frontend', highlight: true },
       { name: 'React', category: 'frontend', highlight: true },
       { name: 'Next.js', category: 'frontend', highlight: true },
+      { name: 'Vite', category: 'frontend' },
       { name: 'Tailwind CSS', category: 'frontend', highlight: true }
     ]
   },
@@ -195,11 +196,11 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     description: 'Constructing robust server logic, API endpoints, and understanding scalable web architectures.',
     iconName: 'Server',
     skills: [
+      { name: 'Django', category: 'backend', highlight: true },
       { name: 'Node.js', category: 'backend', highlight: true },
       { name: 'RESTful APIs', category: 'backend', highlight: true },
       { name: 'HTTP & Routing', category: 'backend' },
-      { name: 'Backend Fundamentals', category: 'backend', highlight: true },
-      { name: 'Authentication Basics', category: 'backend' }
+      { name: 'Authentication & RLS', category: 'backend', highlight: true }
     ]
   },
   {
@@ -208,6 +209,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     description: 'Managing structured data, client-side offline persistence, and cloud backend databases.',
     iconName: 'Database',
     skills: [
+      { name: 'PostgreSQL', category: 'database', highlight: true },
       { name: 'Supabase', category: 'database', highlight: true },
       { name: 'IndexedDB (Offline)', category: 'database', highlight: true },
       { name: 'SQL Fundamentals', category: 'database', highlight: true },
@@ -221,6 +223,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     description: 'Foundational systems and procedural programming powering deep analytical problem solving.',
     iconName: 'Code2',
     skills: [
+      { name: 'Python', category: 'programming', highlight: true },
       { name: 'C Language', category: 'programming', highlight: true },
       { name: 'C++', category: 'programming', highlight: true },
       { name: 'Data Structures Basics', category: 'programming', highlight: true },
@@ -237,6 +240,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: 'GitHub', category: 'tools', highlight: true },
       { name: 'VS Code', category: 'tools', highlight: true },
       { name: 'Vercel Deployment', category: 'tools', highlight: true },
+      { name: 'Automated Testing (Node)', category: 'tools', highlight: true },
       { name: 'npm / Node Ecosystem', category: 'tools' }
     ]
   },

@@ -30,6 +30,15 @@ export interface GithubContributions {
 
 const FALLBACK_REPOS: GithubRepo[] = [
   {
+    name: 'skillsphere',
+    description: 'Full-stack AI-powered EdTech & career development platform built with Python, Django, and PostgreSQL.',
+    html_url: 'https://github.com/ankitojha16/skillsphere',
+    stargazers_count: 2,
+    forks_count: 0,
+    language: 'Python',
+    updated_at: '2026-11-17T23:26:00Z'
+  },
+  {
     name: 'wealthtrack',
     description: 'Offline-first personal finance & wealth analytics PWA with Next.js, TypeScript, IndexedDB, Supabase RLS, 20 calculators, FIRE & debt forecasters.',
     html_url: 'https://github.com/ankitojha16/wealthtrack',
